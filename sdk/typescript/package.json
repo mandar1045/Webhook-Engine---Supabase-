@@ -1,0 +1,27 @@
+{
+  "name": "@webhook-engine/sdk",
+  "version": "1.0.0",
+  "description": "TypeScript client SDK for Webhook Engine — emit events, verify signatures, manage delivery",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "files": [
+    "dist/"
+  ],
+  "keywords": [
+    "webhook",
+    "supabase",
+    "sdk",
+    "events"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
