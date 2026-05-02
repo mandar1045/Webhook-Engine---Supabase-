@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.next/
+dist/
+
+# Environment (contains secrets)
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Supabase local
+.supabase/
+
+# Python
+__pycache__/
+*.egg-info/
+*.pyc
